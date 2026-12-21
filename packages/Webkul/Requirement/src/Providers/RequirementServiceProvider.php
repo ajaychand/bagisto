@@ -2,6 +2,7 @@
 
 namespace Webkul\Requirement\Providers;
 
+use Illuminate\Support\Facades\Route;
 use Illuminate\Support\ServiceProvider;
 
 class RequirementServiceProvider extends ServiceProvider
@@ -20,5 +21,11 @@ class RequirementServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $this->loadMigrationsFrom(__DIR__.'/../Database/Migrations');
+
+        $this->loadViewsFrom(__DIR__.'/../Resources/views', 'requirement');
+
+        $this->loadTranslationsFrom(__DIR__.'/../Resources/lang', 'requirement');
+
+        Route::middleware(['web', 'shop'])->group(__DIR__.'/../Routes/web.php');
     }
 }

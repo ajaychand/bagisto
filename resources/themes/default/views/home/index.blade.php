@@ -278,8 +278,7 @@
             }
 
             function openRequest(title) {
-                document.getElementById('modalTitle').textContent = title === 'Get Best Quotes' ? 'Get quotations from local providers' : 'Post a requirement';
-                document.getElementById('requestModal').classList.add('show');
+                window.location.href = '{{ route('shop.requirements.create') }}';
             }
 
             function closeRequest() {

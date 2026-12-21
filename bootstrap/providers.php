@@ -32,6 +32,7 @@ use Webkul\PayU\Providers\PayUServiceProvider;
 use Webkul\PhonePe\Providers\PhonePeServiceProvider;
 use Webkul\Product\Providers\ProductServiceProvider;
 use Webkul\Razorpay\Providers\RazorpayServiceProvider;
+use Webkul\Requirement\Providers\RequirementServiceProvider;
 use Webkul\RMA\Providers\RMAServiceProvider;
 use Webkul\Rule\Providers\RuleServiceProvider;
 use Webkul\Sales\Providers\SalesServiceProvider;
@@ -85,6 +86,7 @@ return [
     PhonePeServiceProvider::class,
     ProductServiceProvider::class,
     RMAServiceProvider::class,
+    RequirementServiceProvider::class,
     RazorpayServiceProvider::class,
     RuleServiceProvider::class,
     SalesServiceProvider::class,

@@ -46,6 +46,11 @@
             <directory suffix="Test.php">packages/Webkul/EUWithdrawal/tests/Feature</directory>
         </testsuite>
 
+        <!-- Requirement package testsuites. -->
+        <testsuite name="Requirement Feature Test">
+            <directory suffix="Test.php">packages/Webkul/Requirement/tests/Feature</directory>
+        </testsuite>
+
         <!-- FPC package testsuites. -->
         <testsuite name="FPC Unit Test">
             <directory suffix="Test.php">packages/Webkul/FPC/tests/Unit</directory>
