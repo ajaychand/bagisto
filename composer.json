@@ -103,6 +103,7 @@
             "Webkul\\PhonePe\\": "packages/Webkul/PhonePe/src",
             "Webkul\\Product\\": "packages/Webkul/Product/src",
             "Webkul\\RMA\\": "packages/Webkul/RMA/src",
+            "Webkul\\Requirement\\": "packages/Webkul/Requirement/src",
             "Webkul\\Razorpay\\": "packages/Webkul/Razorpay/src",
             "Webkul\\Rule\\": "packages/Webkul/Rule/src",
             "Webkul\\Sales\\": "packages/Webkul/Sales/src",
